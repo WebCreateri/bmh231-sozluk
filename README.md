@@ -1,1 +1,3 @@
 # bmh231-sozluk
+Abdulsamed Aldori 16008124092
+BMH231 • WEBPROGRAMLAMA 
