@@ -1,0 +1,92 @@
+[
+  {
+    "hafta": 3,
+    "kavram": "İstemci",
+    "tanim": "Kullanıcının cihazında çalışan ve sunucudan veri talep eden yazılım veya donanımdır. Genellikle web tarayıcısı bu rolü üstlenir.",
+    "ornek": "Restoranda yemek siparişi veren müşteri gibi düşünülebilir; müşteri isteği iletir, mutfak (sunucu) hazırlar."
+  },
+  {
+    "hafta": 3,
+    "kavram": "Sunucu",
+    "tanim": "İstemciden gelen istekleri karşılayan, veriyi işleyen ve yanıt gönderen bilgisayar veya yazılımdır. Web sitelerinin dosyaları burada barınır.",
+    "ornek": "Bir kütüphanedeki görevli gibi; öğrenci (istemci) kitap ister, görevli (sunucu) rafından bulup verir."
+  },
+  {
+    "hafta": 3,
+    "kavram": "URL",
+    "tanim": "İnternetteki bir kaynağın adresini belirten metindir. Protokol, alan adı ve yol gibi bölümlerden oluşur.",
+    "ornek": "Bir evin açık adresi gibi; mahalle, sokak, kapı no sırasıyla yazılır, URL de kaynağın yerini tarif eder."
+  },
+  {
+    "hafta": 4,
+    "kavram": "Sürüm Kontrolü",
+    "tanim": "Dosyalardaki değişiklikleri zaman içinde kaydeden ve gerektiğinde eski sürümlere dönmeyi sağlayan sistemdir. Ekip çalışmasında çakışmaları önler.",
+    "ornek": "Bir ödev metnini her düzenlediğinizde son_final_v2.docx gibi kopyalar almak yerine, tek dosyada tüm geçmişi görmek gibidir."
+  },
+  {
+    "hafta": 4,
+    "kavram": "Commit",
+    "tanim": "Sürüm kontrol sisteminde yapılan değişikliklerin anlık bir görüntüsünü kaydeden işlemdir. Her commit, projedeki belirli bir durumu temsil eder.",
+    "ornek": "Bir belgeyi yazarken her önemli paragraftan sonra kaydet tuşuna basmak gibi; her kayıt bir commit'tir."
+  },
+  {
+    "hafta": 4,
+    "kavram": "Depo",
+    "tanim": "Sürüm kontrol sisteminde projenin tüm dosyalarını ve geçmiş değişikliklerini barındıran klasördür. GitHub'da her proje bir depoya karşılık gelir.",
+    "ornek": "Bir arşiv dolabı gibi; içinde projenin tüm belgeleri ve eski sürümleri düzenli şekilde saklanır."
+  },
+  {
+    "hafta": 5,
+    "kavram": "HTML Etiketi",
+    "tanim": "Web sayfasındaki içeriğin türünü ve yapısını tanımlayan işaretlerdir. Açılı parantezler içinde yazılır ve tarayıcıya nasıl görüntüleneceğini söyler.",
+    "ornek": "Bir kutunun üzerine kırılabilir veya bu tarafı üste yazmak gibi; etiket de içeriğin nasıl ele alınacağını belirtir."
+  },
+  {
+    "hafta": 5,
+    "kavram": "Öznitelik",
+    "tanim": "HTML etiketlerine eklenen ve o etiket hakkında ek bilgi veren özelliklerdir. Genellikle isim=değer biçiminde yazılır.",
+    "ornek": "Bir ürün kutusunun üzerindeki barkod gibi; kutu (etiket) aynıdır ama barkod (öznitelik) ona özgü bilgi taşır."
+  },
+  {
+    "hafta": 6,
+    "kavram": "CSS Seçici",
+    "tanim": "CSS'te stillerin hangi HTML öğelerine uygulanacağını belirleyen kalıplardır. Etiket adı, sınıf veya kimlik ile seçim yapılabilir.",
+    "ornek": "Bir sınıfta mavi kazak giyenler demek gibi; seçici, belirli özellikteki öğeleri hedef alır."
+  },
+  {
+    "hafta": 6,
+    "kavram": "Kutu Modeli",
+    "tanim": "Her HTML öğesinin içerik, iç boşluk, kenarlık ve dış boşluk katmanlarından oluştuğunu açıklayan modeldir.",
+    "ornek": "Bir hediye kutusu düşünün; içindeki hediye içerik, etrafındaki dolgu malzemesi padding, kutu kenarı border, kutular arası boşluk ise margin'dir."
+  },
+  {
+    "hafta": 6,
+    "kavram": "Duyarlı Tasarım",
+    "tanim": "Web sayfasının farklı ekran boyutlarına uyum sağlayacak şekilde tasarlanmasıdır. Mobil, tablet ve masaüstünde düzgün görünür.",
+    "ornek": "Su gibi düşünülebilir; su, konulduğu kabın şeklini alır, duyarlı tasarım da ekranın şekline uyum sağlar."
+  },
+  {
+    "hafta": 7,
+    "kavram": "JSON",
+    "tanim": "Verileri anahtar-değer çiftleri halinde saklayan, insan ve makine tarafından okunabilir bir metin formatıdır. Web servislerinde veri alışverişinde sıkça kullanılır.",
+    "ornek": "Bir telefon rehberi gibi; her isim (anahtar) yanında numara (değer) bulunur ve bu bilgiler düzenli bir liste halinde tutulur."
+  },
+  {
+    "hafta": 7,
+    "kavram": "Dizi",
+    "tanim": "JSON veya programlamada birden fazla değeri sıralı bir şekilde tutan veri yapısıdır. Köşeli parantezler içinde gösterilir.",
+    "ornek": "Bir alışveriş listesi gibi; listede birden çok ürün yan yana sıralanır ve her birinin bir sırası vardır."
+  },
+  {
+    "hafta": 9,
+    "kavram": "Frontend Framework",
+    "tanim": "Web arayüzü geliştirmeyi hızlandıran, hazır yapılar ve kurallar sunan yazılım kütüphanesidir. React, Vue ve Angular buna örnektir.",
+    "ornek": "Hazır mobilya parçalarıyla ev kurmak gibi; framework, size hazır parçalar verir, siz birleştirip ortaya bir ürün çıkarırsınız."
+  },
+  {
+    "hafta": 9,
+    "kavram": "Bileşen",
+    "tanim": "Framework'lerde arayüzün yeniden kullanılabilir, bağımsız parçalarıdır. Her bileşen kendi içinde bir bütün olarak çalışır.",
+    "ornek": "Lego tuğlaları gibi; her tuğla ayrı bir parçadır ama birleşerek büyük yapıyı oluşturur."
+  }
+]
