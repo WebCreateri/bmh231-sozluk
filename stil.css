@@ -1,0 +1,91 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background-color: #f2f4f8;
+    color: #333;
+}
+
+header {
+    text-align: center;
+    padding: 20px;
+    background-color: #dce8f7;
+    border-radius: 10px;
+}
+.kart-listesi {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.kart {
+    background-color: white;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+}
+.arac-cubugu {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.hafta-filtreleri {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+button {
+    padding: 8px 14px;
+    border: none;
+    border-radius: 6px;
+    background-color: #3569a8;
+    color: white;
+    cursor: pointer;
+}
+.etiket {
+    display: inline-block;
+    background-color: #e1ecff;
+    color: #24518a;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.ingilizce {
+    display: block;
+    font-size: 14px;
+    color: #777;
+    font-weight: normal;
+    margin-top: 5px;
+}
+
+.ornek {
+    background-color: #f5f7fa;
+    padding: 10px;
+    border-left: 3px solid #3569a8;
+}
+@media (max-width: 600px) {
+    body {
+        padding: 10px;
+    }
+
+    .kart-listesi {
+        grid-template-columns: 1fr;
+    }
+
+    .arac-cubugu {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    button {
+        padding: 10px;
+    }
+}
