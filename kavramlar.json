@@ -1,92 +1,202 @@
 [
   {
+    "id": 1,
+    "terim": "İstemci",
+    "ingilizce": "Client",
     "hafta": 3,
-    "kavram": "İstemci",
-    "tanim": "Kullanıcının cihazında çalışan ve sunucudan veri talep eden yazılım veya donanımdır. Genellikle web tarayıcısı bu rolü üstlenir.",
-    "ornek": "Restoranda yemek siparişi veren müşteri gibi düşünülebilir; müşteri isteği iletir, mutfak (sunucu) hazırlar."
+    "tanim": "Bir sunucudan bilgi veya hizmet isteyen cihaz ya da programdır.",
+    "ornek": "Bir internet sitesini açmak için kullandığımız tarayıcı istemci görevi görür."
   },
   {
+    "id": 2,
+    "terim": "Sunucu",
+    "ingilizce": "Server",
     "hafta": 3,
-    "kavram": "Sunucu",
-    "tanim": "İstemciden gelen istekleri karşılayan, veriyi işleyen ve yanıt gönderen bilgisayar veya yazılımdır. Web sitelerinin dosyaları burada barınır.",
-    "ornek": "Bir kütüphanedeki görevli gibi; öğrenci (istemci) kitap ister, görevli (sunucu) rafından bulup verir."
+    "tanim": "İstemcilerden gelen istekleri karşılayan ve onlara veri gönderen bilgisayar veya yazılımdır.",
+    "ornek": "Bir alışveriş sitesine girdiğimizde ürün bilgilerini bize gönderen sistem sunucudur."
   },
   {
+    "id": 3,
+    "terim": "URL",
+    "ingilizce": "Uniform Resource Locator",
     "hafta": 3,
-    "kavram": "URL",
-    "tanim": "İnternetteki bir kaynağın adresini belirten metindir. Protokol, alan adı ve yol gibi bölümlerden oluşur.",
-    "ornek": "Bir evin açık adresi gibi; mahalle, sokak, kapı no sırasıyla yazılır, URL de kaynağın yerini tarif eder."
+    "tanim": "İnternet üzerindeki bir kaynağın adresini belirten bağlantıdır.",
+    "ornek": "Bir internet sitesine girmek için tarayıcıya yazdığımız web adresi URL'dir."
   },
   {
+    "id": 4,
+    "terim": "Sürüm Kontrolü",
+    "ingilizce": "Version Control",
     "hafta": 4,
-    "kavram": "Sürüm Kontrolü",
-    "tanim": "Dosyalardaki değişiklikleri zaman içinde kaydeden ve gerektiğinde eski sürümlere dönmeyi sağlayan sistemdir. Ekip çalışmasında çakışmaları önler.",
-    "ornek": "Bir ödev metnini her düzenlediğinizde son_final_v2.docx gibi kopyalar almak yerine, tek dosyada tüm geçmişi görmek gibidir."
+    "tanim": "Bir dosyada veya projede yapılan değişiklikleri kaydetmeye ve takip etmeye yarayan sistemdir.",
+    "ornek": "Bir ödev dosyasının eski ve yeni hâllerini takip etmek sürüm kontrolüne örnektir."
   },
   {
+    "id": 5,
+    "terim": "Commit",
+    "ingilizce": "Commit",
     "hafta": 4,
-    "kavram": "Commit",
-    "tanim": "Sürüm kontrol sisteminde yapılan değişikliklerin anlık bir görüntüsünü kaydeden işlemdir. Her commit, projedeki belirli bir durumu temsil eder.",
-    "ornek": "Bir belgeyi yazarken her önemli paragraftan sonra kaydet tuşuna basmak gibi; her kayıt bir commit'tir."
+    "tanim": "Projede yapılan değişikliklerin açıklama eklenerek sürüm kontrol sistemine kaydedilmesidir.",
+    "ornek": "Bir web sitesine yeni bir bölüm ekledikten sonra bu değişikliği GitHub'a kaydetmek commit işlemidir."
   },
   {
+    "id": 6,
+    "terim": "Depo",
+    "ingilizce": "Repository",
     "hafta": 4,
-    "kavram": "Depo",
-    "tanim": "Sürüm kontrol sisteminde projenin tüm dosyalarını ve geçmiş değişikliklerini barındıran klasördür. GitHub'da her proje bir depoya karşılık gelir.",
-    "ornek": "Bir arşiv dolabı gibi; içinde projenin tüm belgeleri ve eski sürümleri düzenli şekilde saklanır."
+    "tanim": "Bir projeye ait dosyaların ve değişiklik geçmişinin saklandığı alandır.",
+    "ornek": "GitHub üzerinde oluşturduğumuz bmh231-sozluk projesi bir depodur."
   },
   {
+    "id": 7,
+    "terim": "HTML Etiketi",
+    "ingilizce": "HTML Tag",
     "hafta": 5,
-    "kavram": "HTML Etiketi",
-    "tanim": "Web sayfasındaki içeriğin türünü ve yapısını tanımlayan işaretlerdir. Açılı parantezler içinde yazılır ve tarayıcıya nasıl görüntüleneceğini söyler.",
-    "ornek": "Bir kutunun üzerine kırılabilir veya bu tarafı üste yazmak gibi; etiket de içeriğin nasıl ele alınacağını belirtir."
+    "tanim": "Web sayfasındaki içeriklerin yapısını ve anlamını belirlemek için kullanılan HTML işaretidir.",
+    "ornek": "Bir sayfada başlık oluşturmak için h1 etiketinin kullanılması."
   },
   {
+    "id": 8,
+    "terim": "Öznitelik",
+    "ingilizce": "Attribute",
     "hafta": 5,
-    "kavram": "Öznitelik",
-    "tanim": "HTML etiketlerine eklenen ve o etiket hakkında ek bilgi veren özelliklerdir. Genellikle isim=değer biçiminde yazılır.",
-    "ornek": "Bir ürün kutusunun üzerindeki barkod gibi; kutu (etiket) aynıdır ama barkod (öznitelik) ona özgü bilgi taşır."
+    "tanim": "HTML etiketlerine ek bilgi ve özellik kazandıran ifadelerdir.",
+    "ornek": "Bir resmin adresini belirtmek için img etiketinde src özniteliğinin kullanılması."
   },
   {
+    "id": 9,
+    "terim": "CSS Seçici",
+    "ingilizce": "CSS Selector",
+    "hafta": 5,
+    "tanim": "HTML içerisindeki hangi elemanlara stil uygulanacağını belirleyen ifadedir.",
+    "ornek": "Bir sayfadaki bütün paragraf yazılarının rengini değiştirmek için p seçicisinin kullanılması."
+  },
+  {
+    "id": 10,
+    "terim": "const",
+    "ingilizce": "Constant Declaration",
     "hafta": 6,
-    "kavram": "CSS Seçici",
-    "tanim": "CSS'te stillerin hangi HTML öğelerine uygulanacağını belirleyen kalıplardır. Etiket adı, sınıf veya kimlik ile seçim yapılabilir.",
-    "ornek": "Bir sınıfta mavi kazak giyenler demek gibi; seçici, belirli özellikteki öğeleri hedef alır."
+    "tanim": "JavaScript dilinde yeniden değer atanamayan değişkenler tanımlamak için kullanılan anahtar kelimedir.",
+    "ornek": "Bir öğrencinin doğum yılını sabit tutmak için const kullanılabilir."
   },
   {
+    "id": 11,
+    "terim": "let",
+    "ingilizce": "Block-scoped Variable Declaration",
     "hafta": 6,
-    "kavram": "Kutu Modeli",
-    "tanim": "Her HTML öğesinin içerik, iç boşluk, kenarlık ve dış boşluk katmanlarından oluştuğunu açıklayan modeldir.",
-    "ornek": "Bir hediye kutusu düşünün; içindeki hediye içerik, etrafındaki dolgu malzemesi padding, kutu kenarı border, kutular arası boşluk ise margin'dir."
+    "tanim": "JavaScript dilinde değeri sonradan değiştirilebilen değişkenler oluşturmak için kullanılır.",
+    "ornek": "Bir oyundaki puan her arttığında değiştiği için let ile tanımlanabilir."
   },
   {
+    "id": 12,
+    "terim": "Şablon Dizge",
+    "ingilizce": "Template Literal",
     "hafta": 6,
-    "kavram": "Duyarlı Tasarım",
-    "tanim": "Web sayfasının farklı ekran boyutlarına uyum sağlayacak şekilde tasarlanmasıdır. Mobil, tablet ve masaüstünde düzgün görünür.",
-    "ornek": "Su gibi düşünülebilir; su, konulduğu kabın şeklini alır, duyarlı tasarım da ekranın şekline uyum sağlar."
+    "tanim": "JavaScript içerisinde metinleri ters tırnak kullanarak yazmayı ve değişkenleri metne eklemeyi sağlayan yapıdır.",
+    "ornek": "Bir kullanıcıya Merhaba Ali mesajını göstermek için kullanıcının adını metne eklemek."
   },
   {
+    "id": 13,
+    "terim": "JSON",
+    "ingilizce": "JavaScript Object Notation",
     "hafta": 7,
-    "kavram": "JSON",
-    "tanim": "Verileri anahtar-değer çiftleri halinde saklayan, insan ve makine tarafından okunabilir bir metin formatıdır. Web servislerinde veri alışverişinde sıkça kullanılır.",
-    "ornek": "Bir telefon rehberi gibi; her isim (anahtar) yanında numara (değer) bulunur ve bu bilgiler düzenli bir liste halinde tutulur."
+    "tanim": "Verileri belirli bir düzende saklamak ve farklı sistemler arasında aktarmak için kullanılan veri biçimidir.",
+    "ornek": "Bir öğrenciye ait ad, numara ve bölüm bilgilerinin JSON dosyasında tutulması."
   },
   {
+    "id": 14,
+    "terim": "Dizi",
+    "ingilizce": "Array",
     "hafta": 7,
-    "kavram": "Dizi",
-    "tanim": "JSON veya programlamada birden fazla değeri sıralı bir şekilde tutan veri yapısıdır. Köşeli parantezler içinde gösterilir.",
-    "ornek": "Bir alışveriş listesi gibi; listede birden çok ürün yan yana sıralanır ve her birinin bir sırası vardır."
+    "tanim": "Birden fazla değeri tek bir değişken içerisinde sıralı şekilde tutmaya yarayan veri yapısıdır.",
+    "ornek": "Bir alışveriş listesindeki ürün isimlerinin tek bir dizi içerisinde saklanması."
   },
   {
-    "hafta": 9,
-    "kavram": "Frontend Framework",
-    "tanim": "Web arayüzü geliştirmeyi hızlandıran, hazır yapılar ve kurallar sunan yazılım kütüphanesidir. React, Vue ve Angular buna örnektir.",
-    "ornek": "Hazır mobilya parçalarıyla ev kurmak gibi; framework, size hazır parçalar verir, siz birleştirip ortaya bir ürün çıkarırsınız."
+    "id": 15,
+    "terim": "Olay Döngüsü",
+    "ingilizce": "Event Loop",
+    "hafta": 7,
+    "tanim": "JavaScript'te bekleyen işlemlerin uygun zamanda çalıştırılmasını sağlayan mekanizmadır.",
+    "ornek": "Bir internet sayfasında butona tıklandığında ilgili işlemin sırası geldiğinde çalıştırılması."
   },
   {
+    "id": 16,
+    "terim": "Frontend Framework",
+    "ingilizce": "Frontend Framework",
     "hafta": 9,
-    "kavram": "Bileşen",
-    "tanim": "Framework'lerde arayüzün yeniden kullanılabilir, bağımsız parçalarıdır. Her bileşen kendi içinde bir bütün olarak çalışır.",
-    "ornek": "Lego tuğlaları gibi; her tuğla ayrı bir parçadır ama birleşerek büyük yapıyı oluşturur."
+    "tanim": "Web sitelerinin kullanıcıya görünen bölümünü geliştirmeyi kolaylaştıran hazır yapı ve araçlar bütünüdür.",
+    "ornek": "Bir web uygulamasının arayüzünü geliştirmek için Angular kullanılması."
+  },
+  {
+    "id": 17,
+    "terim": "Bileşen",
+    "ingilizce": "Component",
+    "hafta": 9,
+    "tanim": "Bir web sayfasında tekrar kullanılabilen ve belirli bir görevi yerine getiren arayüz parçasıdır.",
+    "ornek": "Bir alışveriş sitesinde farklı ürünlerde kullanılan ürün kartları birer bileşendir."
+  },
+  {
+    "id": 18,
+    "terim": "React",
+    "ingilizce": "React",
+    "hafta": 9,
+    "tanim": "Kullanıcı arayüzleri geliştirmek için kullanılan JavaScript kütüphanesidir.",
+    "ornek": "Bir sosyal medya sitesinin gönderi ve yorum bölümlerinin React ile hazırlanması."
+  },
+  {
+    "id": 19,
+    "terim": "İstemci Tarafında Oluşturma",
+    "ingilizce": "Client-Side Rendering (CSR)",
+    "hafta": 10,
+    "tanim": "Web sayfasının içeriğinin tarayıcıda JavaScript kullanılarak oluşturulması yöntemidir.",
+    "ornek": "Bir web uygulamasında sayfanın içeriğinin tarayıcıda JavaScript ile yüklenmesi."
+  },
+  {
+    "id": 20,
+    "terim": "Sunucu Tarafında Oluşturma",
+    "ingilizce": "Server-Side Rendering (SSR)",
+    "hafta": 10,
+    "tanim": "Web sayfasının HTML içeriğinin sunucuda hazırlanarak tarayıcıya gönderilmesi yöntemidir.",
+    "ornek": "Bir haber sitesinde haber içeriğinin sunucuda hazırlanıp ziyaretçiye gönderilmesi."
+  },
+  {
+    "id": 21,
+    "terim": "Statik Site Oluşturma",
+    "ingilizce": "Static Site Generation (SSG)",
+    "hafta": 10,
+    "tanim": "Web sayfalarının önceden hazırlanarak HTML dosyaları şeklinde oluşturulması yöntemidir.",
+    "ornek": "Bir kişisel tanıtım sitesinin sayfalarının önceden hazırlanıp ziyaretçilere sunulması."
+  },
+  {
+    "id": 22,
+    "terim": "Sayfa Yönlendirme",
+    "ingilizce": "Routing",
+    "hafta": 10,
+    "tanim": "Kullanıcının istediği URL adresine göre uygun sayfanın veya içeriğin gösterilmesini sağlayan yapıdır.",
+    "ornek": "Bir internet sitesinde Ana Sayfa bağlantısına tıklayınca ana sayfanın açılması."
+  },
+  {
+    "id": 23,
+    "terim": "API Rotaları",
+    "ingilizce": "API Routes",
+    "hafta": 10,
+    "tanim": "Bir uygulamanın belirli adresler üzerinden veri alışverişi yapmasını sağlayan sunucu uç noktalarıdır.",
+    "ornek": "Bir hava durumu uygulamasının belirli bir API adresinden hava durumu bilgilerini alması."
+  },
+  {
+    "id": 24,
+    "terim": "ASP.NET Core",
+    "ingilizce": "ASP.NET Core",
+    "hafta": 11,
+    "tanim": "Microsoft tarafından geliştirilen, web uygulamaları ve web servisleri oluşturmak için kullanılan açık kaynaklı bir geliştirme çatısıdır.",
+    "ornek": "Bir okulun öğrenci kayıt sisteminin ASP.NET Core kullanılarak geliştirilmesi."
+  },
+  {
+    "id": 25,
+    "terim": "Django",
+    "ingilizce": "Django",
+    "hafta": 11,
+    "tanim": "Python programlama dili ile web uygulamaları geliştirmek için kullanılan açık kaynaklı bir web çatısıdır.",
+    "ornek": "Bir blog sitesinin kullanıcı, yazı ve yorum işlemlerinin Django ile geliştirilmesi."
   }
 ]
