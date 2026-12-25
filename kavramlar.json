@@ -1,3 +1,4 @@
+
 [
   {
     "id": 1,
@@ -198,5 +199,45 @@
     "hafta": 11,
     "tanim": "Python programlama dili ile web uygulamaları geliştirmek için kullanılan açık kaynaklı bir web çatısıdır.",
     "ornek": "Bir blog sitesinin kullanıcı, yazı ve yorum işlemlerinin Django ile geliştirilmesi."
+  },
+  {
+    "id": 26,
+    "terim": "Minimal API",
+    "ingilizce": "Minimal API",
+    "hafta": 11,
+    "tanim": "ASP.NET Core içerisinde daha az kod kullanarak HTTP uç noktaları oluşturmayı sağlayan yaklaşımdır.",
+    "ornek": "Bir uygulamada ürün listesini döndüren basit bir GET uç noktasının Minimal API ile oluşturulması."
+  },
+  {
+    "id": 27,
+    "terim": "Controller",
+    "ingilizce": "Controller",
+    "hafta": 11,
+    "tanim": "Bir web uygulamasında gelen istekleri karşılayan, gerekli işlemleri yöneten ve uygun yanıtı döndüren sınıftır.",
+    "ornek": "Bir öğrenci yönetim sisteminde öğrencileri listeleyen işlemin StudentController içerisinde bulunması."
+  },
+  {
+    "id": 28,
+    "terim": "CRUD",
+    "ingilizce": "Create, Read, Update, Delete",
+    "hafta": 12,
+    "tanim": "Veritabanındaki kayıtları oluşturma, okuma, güncelleme ve silme işlemlerinin genel adıdır.",
+    "ornek": "Bir öğrenci sistemine yeni öğrenci eklemek, öğrencileri listelemek, bilgilerini değiştirmek ve silmek CRUD işlemleridir."
+  },
+  {
+    "id": 29,
+    "terim": "ACID",
+    "ingilizce": "Atomicity, Consistency, Isolation, Durability",
+    "hafta": 12,
+    "tanim": "Veritabanı işlemlerinin güvenilir olmasını sağlayan atomiklik, tutarlılık, yalıtım ve kalıcılık özelliklerinin bütünüdür.",
+    "ornek": "Bir banka havalesinde para gönderme işleminin yarım kalmaması ve tamamlandığında kaydın korunması ACID özelliklerine örnektir."
+  },
+  {
+    "id": 30,
+    "terim": "NoSQL",
+    "ingilizce": "Not Only SQL",
+    "hafta": 12,
+    "tanim": "İlişkisel tablolar dışında belge, anahtar-değer veya grafik gibi farklı veri modelleri kullanabilen veritabanı yaklaşımıdır.",
+    "ornek": "Bir uygulamanın kullanıcı bilgilerini belge tabanlı bir veritabanında saklaması NoSQL kullanımına örnektir."
   }
 ]
